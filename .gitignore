@@ -1,0 +1,107 @@
+# ============================================================
+# AkarHub - Django backend + React/Vite frontend
+# Keep source code, migrations, lock files and public assets tracked.
+# ============================================================
+
+# --- Environment variables / secrets ---
+.env
+.env.*
+!.env.example
+!.env.*.example
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+# Private credentials / local secrets
+.secrets/
+*.pem
+*.key
+
+# --- Python / Django ---
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+backend/venv/
+backend/.venv/
+
+# Python tooling and test output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+pip-wheel-metadata/
+
+# Django generated files and local database / uploads
+*.sqlite3
+*.sqlite3-journal
+*.db
+backend/staticfiles/
+staticfiles/
+backend/media/
+media/
+
+# --- Node.js / React / Vite ---
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+**/build/
+.vite/
+**/.vite/
+dist-ssr/
+coverage/
+**/coverage/
+
+# Package-manager and runtime logs (keep package-lock.json / yarn.lock / pnpm-lock.yaml)
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+logs/
+
+# --- Backups and generated archives ---
+backups/
+**/backups/
+*.dump
+*.backup
+*.bak
+*.sql.gz
+*.sqlite3.gz
+
+# --- Deployment / tooling output ---
+.netlify/
+.vercel/
+.playwright/
+playwright-report/
+test-results/
+
+# --- Editors and operating systems ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
